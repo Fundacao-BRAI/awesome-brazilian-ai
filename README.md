@@ -1,189 +1,91 @@
 # Awesome Brazilian AI 🇧🇷
 
-A curated list of awesome Brazilian Artificial Intelligence initiatives, models, datasets, benchmarks, organizations, and resources.
+Uma lista curada de iniciativas de Inteligência Artificial brasileiras, incluindo modelos, datasets, benchmarks, organizações, ferramentas e comunidades.
+
+[English Version](README.en.md) <!-- Link de alternância de idioma -->
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE)
 
-## Table of Contents
+---
 
-- [🤖 Models](#-models)
-  - [Foundation Models](#foundation-models)
-  - [Embedding Models](#embedding-models)
-  - [Vision Models](#vision-models)
-  - [Speech Models](#speech-models)
+## 📖 Sumário
+
+- [🤖 Modelos](#-modelos)
+  - [Modelos de Fundação (LLMs)](#modelos-de-fundação-llms)
+  - [Modelos de Representação (Embeddings / BERT)](#modelos-de-representação-embeddings--bert)
+  - [Modelos Clínicos / Médicos](#modelos-clínicos--médicos)
 - [📊 Benchmarks](#-benchmarks)
-  - [General](#general)
-  - [Portuguese](#portuguese)
-  - [Education](#education)
-  - [Law](#law)
-  - [Healthcare](#healthcare)
 - [📚 Datasets](#-datasets)
-  - [Open](#open)
-  - [Government](#government)
-  - [Academic](#academic)
-  - [Synthetic](#synthetic)
-- [🏛 Universities](#-universities)
-- [🔬 Research Labs](#-research-labs)
-- [🏢 Companies](#-companies)
-- [📰 Papers](#-papers)
-- [🎓 Courses](#-courses)
-- [👥 Communities](#-communities)
-- [🛠 Tools](#-tools)
-- [📅 Events](#-events)
-- [💰 Funding Programs](#-funding-programs)
-- [📖 Books](#-books)
-- [🤝 Contributing](#-contributing)
+- [🔬 Laboratórios e Centros de Pesquisa](#-laboratórios-e-centros-de-pesquisa)
+- [🏢 Empresas e Iniciativas](#-empresas-e-iniciativas)
+- [👥 Comunidades](#-comunidades)
+- [🤝 Contribuição](#-contribuição)
 
 ---
 
-## 🤖 Models
+## 🤖 Modelos
 
-### Foundation Models
-*Open-source and proprietary foundation models trained on Portuguese or by Brazilian teams.*
+### Modelos de Fundação (LLMs)
+*Modelos de linguagem generativos pré-treinados ou ajustados para português por equipes brasileiras.*
 
-*   *No entries yet. Contribute!*
+*   **[Sabiá (Maritaca AI)](https://github.com/maritaca-ai)** - Uma família de LLMs (incluindo Sabiá-2 e Sabiá-4) desenvolvidos pela Maritaca AI, altamente otimizados para o contexto acadêmico, jurídico e linguístico brasileiro.
+*   **[Tucano / Tucano 2](https://github.com/Nkluge-correa/Tucano)** [![GitHub stars](https://img.shields.io/github/stars/Nkluge-correa/Tucano?style=flat-square)](https://github.com/Nkluge-correa/Tucano) - Modelos de linguagem pré-treinados nativamente em português (variando de 0.5B a 3.7B de parâmetros), com variantes Instruct e de raciocínio lógico (Think) sob a organização Polygl0t.
+*   **[Cabrita (22-hours)](https://github.com/22-hours/cabrita)** [![GitHub stars](https://img.shields.io/github/stars/22-hours/cabrita?style=flat-square)](https://github.com/22-hours/cabrita) - Um dos primeiros esforços pioneiros de fine-tuning de instrução em português brasileiro baseados no LLaMA, utilizando adaptação de baixo posto (LoRA).
+*   **[Bode (Recogna NLP)](https://huggingface.co/recogna-nlp)** - Série de LLMs baseados em LLaMA-2 finetunados em português brasileiro para responder a instruções de forma natural.
 
-### Embedding Models
-*Text, image, or multimodal embedding models optimized for Portuguese.*
+### Modelos de Representação (Embeddings / BERT)
+*Modelos de processamento de linguagem natural focados em representação vetorial e classificação.*
 
-*   *No entries yet. Contribute!*
+*   **[BERTimbau (NeuralMind)](https://github.com/neuralmind-ai/portuguese-bert)** [![GitHub stars](https://img.shields.io/github/stars/neuralmind-ai/portuguese-bert?style=flat-square)](https://github.com/neuralmind-ai/portuguese-bert) - Modelos BERT (Base e Large) pré-treinados em português do Brasil usando o corpus BrWaC. O principal modelo de representação em PT-BR para tarefas como NER e classificação.
 
-### Vision Models
-*Computer Vision models tailored for Brazilian contexts, documents, or general use.*
+### Modelos Clínicos / Médicos
+*Modelos ajustados com foco em medicina e prontuários médicos brasileiros.*
 
-*   *No entries yet. Contribute!*
-
-### Speech Models
-*Text-to-Speech (TTS), Automatic Speech Recognition (ASR), and other audio models.*
-
-*   *No entries yet. Contribute!*
+*   **[BioBERTpt (HAILab-PUCPR)](https://github.com/HAILab-PUCPR/BioBERTpt)** [![GitHub stars](https://img.shields.io/github/stars/HAILab-PUCPR/BioBERTpt?style=flat-square)](https://github.com/HAILab-PUCPR/BioBERTpt) - Modelo de representação clínica pré-treinado sobre notas e prontuários em português brasileiro.
+*   **[MED-LLM-BR (HAILab-PUCPR)](https://github.com/HAILab-PUCPR/MED-LLM-BR)** [![GitHub stars](https://img.shields.io/github/stars/HAILab-PUCPR/MED-LLM-BR?style=flat-square)](https://github.com/HAILab-PUCPR/MED-LLM-BR) - Projeto colaborativo para desenvolvimento de LLMs especializados em medicina para o ecossistema brasileiro.
 
 ---
 
 ## 📊 Benchmarks
+*Conjuntos de testes e avaliações voltados para aferir a capacidade de modelos em português.*
 
-### General
-*General evaluation benchmarks for AI systems.*
-
-*   *No entries yet. Contribute!*
-
-### Portuguese
-*Benchmarks evaluating Portuguese language understanding, generation, and reasoning.*
-
-*   *No entries yet. Contribute!*
-
-### Education
-*Evaluation datasets and benchmarks focusing on Brazilian educational exams (e.g., ENEM) and tasks.*
-
-*   *No entries yet. Contribute!*
-
-### Law
-*Legal NLP benchmarks, document processing, and reasoning tasks in the Brazilian legal context.*
-
-*   *No entries yet. Contribute!*
-
-### Healthcare
-*Medical NLP, clinical evaluation, and health-related benchmarks.*
-
-*   *No entries yet. Contribute!*
+*   **[ASSIN 2](https://github.com/tarsilamarinho/ASSIN2)** - Benchmark de Avaliação de Similaridade Semântica e Inferência Textual em português.
+*   **[FaQuAD](https://github.com/hugo-oliveira/faquad)** [![GitHub stars](https://img.shields.io/github/stars/hugo-oliveira/faquad?style=flat-square)](https://github.com/hugo-oliveira/faquad) - Dataset brasileiro de resposta a perguntas de leitura compreensiva (estilo SQuAD).
 
 ---
 
 ## 📚 Datasets
+*Corpora e bases de dados abertas para treinamento e avaliação.*
 
-### Open
-*General-purpose open datasets for training and evaluation.*
-
-*   *No entries yet. Contribute!*
-
-### Government
-*Public datasets provided by Brazilian government bodies and organizations (e.g., Portal da Transparência, INEP).*
-
-*   *No entries yet. Contribute!*
-
-### Academic
-*Datasets created and curated by Brazilian universities and research institutes.*
-
-*   *No entries yet. Contribute!*
-
-### Synthetic
-*Synthetically generated datasets for training or evaluating AI models.*
-
-*   *No entries yet. Contribute!*
+*   **[Corpus Carolina (C4AI/USP)](https://huggingface.co/datasets/carolina-c4ai/corpus-carolina)** - Um corpus aberto e de grande escala de português brasileiro contemporâneo, ricamente anotado com metadados de tipologia e proveniência textual.
+*   **[BrWaC (Brazilian Web as Corpus)](https://www.linguateca.pt/acesso/corpus.php?corpus=BRWAC)** - Um dos maiores corpora da web em português brasileiro, amplamente utilizado no pré-treinamento de modelos como o BERTimbau.
 
 ---
 
-## 🏛 Universities
-*Brazilian universities with active AI departments, postgraduate programs, and initiatives.*
+## 🔬 Laboratórios e Centros de Pesquisa
+*Centros e grupos acadêmicos de destaque na pesquisa de IA no Brasil.*
 
-*   *No entries yet. Contribute!*
-
----
-
-## 🔬 Research Labs
-*Active research groups, labs, and institutes specializing in AI in Brazil.*
-
-*   *No entries yet. Contribute!*
+*   **[C4AI - Centro de Inteligência Artificial](https://c4ai.inova.usp.br/)** - Centro de pesquisa sediado na USP, financiado pela IBM, FAPESP e USP, focado no desenvolvimento de IA aplicada a desafios sociais e econômicos no Brasil.
+*   **[Recogna NLP](https://recogna-nlp.github.io/)** - Grupo de pesquisa focado em PLN, biometria e reconhecimento de padrões em português brasileiro.
 
 ---
 
-## 🏢 Companies
-*Brazilian companies, startups, and tech firms building and deploying AI products.*
+## 🏢 Empresas e Iniciativas
+*Startups e empresas brasileiras focadas em inovação em Inteligência Artificial.*
 
-*   *No entries yet. Contribute!*
-
----
-
-## 📰 Papers
-*Key papers, publications, and survey documents defining the landscape of Brazilian AI.*
-
-*   *No entries yet. Contribute!*
+*   **[NeuralMind](https://neuralmind.ai/)** - Empresa brasileira pioneira que desenvolve soluções corporativas inteligentes utilizando modelos avançados de PLN (criadores do BERTimbau).
+*   **[Maritaca AI](https://maritaca.ai/)** - Startup brasileira voltada para a criação de LLMs de alta performance sob medida para o idioma português e a realidade nacional (criadores da família Sabiá).
 
 ---
 
-## 🎓 Courses
-*High-quality courses, tutorials, and educational programs on AI from Brazilian providers.*
+## 👥 Comunidades
+*Comunidades ativas e redes de compartilhamento de conhecimento sobre IA no Brasil.*
 
-*   *No entries yet. Contribute!*
-
----
-
-## 👥 Communities
-*Communities, user groups, and non-profits fostering AI discussion and collaboration in Brazil.*
-
-*   *No entries yet. Contribute!*
+*   **[Data Hackers](https://datahackers.com.br/)** - A maior comunidade de Data Science, Machine Learning e IA do Brasil, com fóruns, newsletters, podcasts e meetups ativos.
 
 ---
 
-## 🛠 Tools
-*Libraries, SDKs, APIs, and developer tools created by the Brazilian community.*
+## 🤝 Contribuição
 
-*   *No entries yet. Contribute!*
-
----
-
-## 📅 Events
-*Conferences, workshops, hackathons, and meetups centered around AI in Brazil.*
-
-*   *No entries yet. Contribute!*
-
----
-
-## 💰 Funding Programs
-*Grants, funding bodies, and public/private programs supporting AI research and startups in Brazil.*
-
-*   *No entries yet. Contribute!*
-
----
-
-## 📖 Books
-*Books and textbooks written by Brazilian authors or focused on the Brazilian AI landscape.*
-
-*   *No entries yet. Contribute!*
-
----
-
-## 🤝 Contributing
-
-Contributions are very welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn how to propose new resources.
+Contribuições são muito bem-vindas! Por favor, leia [CONTRIBUTING.md](CONTRIBUTING.md) para aprender a como propor novos recursos.
