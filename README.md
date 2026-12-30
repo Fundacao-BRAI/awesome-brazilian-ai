@@ -87,6 +87,7 @@ Uma lista curada de iniciativas de Inteligência Artificial brasileiras, incluin
 ## 🏢 Empresas e Iniciativas
 *Startups e empresas brasileiras focadas em inovação em Inteligência Artificial.*
 
+*   **[Longitud](https://longitud.com.br/)** - Projeto brasileiro independente em Beta experimental gratuito, voltado à continuidade do contexto pessoal em conversas com IA.
 *   **[NeuralMind](https://neuralmind.ai/)** | [GitHub](https://github.com/neuralmind-ai) - Empresa brasileira pioneira que desenvolve soluções corporativas inteligentes utilizando modelos avançados de PLN (criadores do BERTimbau).
 *   **[Maritaca AI](https://maritaca.ai/)** | [GitHub](https://github.com/maritaca-ai) - Startup brasileira voltada para a criação de LLMs de alta performance sob medida para o idioma português e a realidade nacional (criadores da família Sabiá).
 
